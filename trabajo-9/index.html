@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tienda Online - Pre-Entrega 9</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/main.js"></script>
+</head>
+<body>
+    <header>
+        <h1>Tienda Online</h1>
+    </header>
+
+    <main class="contenedor">
+        <div id="banner-promocion" class="banner-promo" style="display: none;"></div>
+
+        <form id="form-producto">
+            <h2>Nuevo Producto</h2>
+            <input type="text" id="nombre" placeholder="Nombre del producto" required>
+            <input type="number" id="precio" placeholder="Precio ($)" min="1" step="any" required>
+            <input type="text" id="categoria" placeholder="Categoría" required>
+            <input type="number" id="stock" placeholder="Stock disponible" min="0" required>
+            
+            <p id="mensaje-error" class="mensaje-error"></p>
+            <button type="submit">Agregar al catálogo</button>
+        </form>
+
+        <section class="busqueda">
+            <input type="text" id="busqueda" placeholder="Buscar por nombre o categoría (Esc para limpiar)...">
+        </section>
+
+        <section id="contenedor-productos" class="grilla"></section>
+    </main>
+</body>
+</html>
+
